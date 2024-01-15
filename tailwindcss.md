@@ -1,1 +1,1 @@
-![](![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/94e4a305-f804-42b2-b151-9faf892ffa79/37989454-24fd-4c30-8f9a-59f78a0ea5de/Untitled.png))
+<img width="600" alt="Untitled" src="https://github.com/FRONTENDSCHOOL8/taing/assets/132893321/26c56138-6f64-4f34-9144-24515041628e">
