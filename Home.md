@@ -8,7 +8,7 @@
 
 # 구성원
 
-|🧑‍💻 강선영|조장 / 스크럼 마스터|main page|
-|🧑‍💻 문예은|마일스톤 관리|profile page|
-|🧑‍💻 박다은|응원 담당|landing page|
-|🧑‍💻 김훈|노션 담당|login page|
+- 🧑‍💻 강선영 : 조장 / 스크럼 마스터, main page
+- 🧑‍💻 문예은 : 마일스톤 관리, profile page
+- 🧑‍💻 박다은 : 응원 담당, landing page
+- 🧑‍💻 김훈 : 노션 담당, login page
