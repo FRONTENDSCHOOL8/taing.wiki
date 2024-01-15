@@ -1,2 +1,1 @@
-# 노션 링크
-https://www.notion.so/tailwind-e5696d44c5e24c49b4fb6d9130b13582?pvs=4
+![](![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/94e4a305-f804-42b2-b151-9faf892ffa79/37989454-24fd-4c30-8f9a-59f78a0ea5de/Untitled.png))
